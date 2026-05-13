@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scray Cheese &middot; Before vs After &middot; AG1 Consulting</title>
+<meta name="description" content="Scray Cheese Factory has 102 years and four generations in De Pere, Wisconsin, and almost none of it is readable to Google AI search. Audit and 90-day plan from AG1 Consulting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --butter: #F2C94C;
+  --butter-deep: #C99A1F;
+  --red: #A6261C;
+  --red-deep: #7A1612;
+  --cream: #FAF6EC;
+  --bone: #F1E9D2;
+  --barn: #5B3A24;
+  --barn-deep: #3D2616;
+  --forest: #3F5E3A;
+  --ink: #1E1E1E;
+  --ink-soft: #4A4A4A;
+  --line: #DCD1B6;
+  --green: #3F5E3A;
+  --white: #FFFFFF;
+  --serif: 'Bitter', Georgia, serif;
+  --sans: 'Inter', system-ui, sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--cream); color: var(--ink); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--red); text-decoration: none; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+.topbar { background: var(--barn); color: var(--cream); padding: 10px 0; font-size: 13px; }
+.topbar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.topbar-tag { color: var(--butter); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; font-size: 11px; }
+
+.hero { padding: 100px 0 80px; background: var(--cream); position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; top: 5%; right: -10%; width: 700px; height: 700px; background: radial-gradient(circle, rgba(242, 201, 76, 0.18), transparent 65%); filter: blur(60px); pointer-events: none; }
+.hero-grid { max-width: 1000px; margin: 0 auto; position: relative; z-index: 2; }
+.eyebrow { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--red); font-weight: 700; margin-bottom: 24px; display: block; }
+.hero h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(44px, 6.5vw, 84px); line-height: 1.05; letter-spacing: -0.015em; margin-bottom: 32px; color: var(--barn); }
+.hero h1 em { font-style: italic; color: var(--red); }
+.hero p { color: var(--ink-soft); font-size: 19px; max-width: 720px; line-height: 1.55; }
+
+.section { padding: 80px 0; position: relative; }
+.section.alt { background: var(--bone); }
+.section.dark { background: var(--barn); color: var(--cream); }
+.section.dark .section-title { color: var(--butter); }
+.section.dark .section-sub { color: rgba(250, 246, 236, 0.78); }
+.section-title { font-family: var(--serif); font-weight: 700; font-size: clamp(32px, 4vw, 56px); letter-spacing: -0.015em; line-height: 1.05; margin-bottom: 16px; color: var(--barn); }
+.section-title em { font-style: italic; color: var(--red); }
+.section.dark .section-title em { color: var(--butter); }
+.section-sub { color: var(--ink-soft); font-size: 17px; margin-bottom: 56px; max-width: 720px; line-height: 1.6; }
+
+.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.compare-card { border: 2px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--white); transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s; }
+.compare-card:hover { border-color: var(--red); transform: translateY(-4px); box-shadow: 0 16px 48px rgba(166, 38, 28, 0.12); }
+.compare-label { padding: 16px 24px; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; }
+.compare-label.current { background: rgba(166, 38, 28, 0.08); color: var(--red); border-bottom: 2px solid rgba(166, 38, 28, 0.18); }
+.compare-label.new { background: rgba(242, 201, 76, 0.18); color: var(--butter-deep); border-bottom: 2px solid var(--butter); }
+.compare-preview { aspect-ratio: 16/10; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.compare-preview-content { position: relative; z-index: 2; text-align: center; padding: 32px; }
+.compare-preview-content h3 { font-family: var(--serif); font-size: 32px; font-weight: 700; }
+.compare-preview-content p { font-size: 14px; margin-top: 12px; }
+.compare-preview.current-bg { background: linear-gradient(135deg, var(--bone), var(--cream)); }
+.compare-preview.current-bg .compare-preview-content h3 { color: var(--barn); }
+.compare-preview.current-bg .compare-preview-content p { color: var(--ink-soft); }
+.compare-preview.new-bg { background: linear-gradient(135deg, var(--butter), var(--red)); }
+.compare-preview.new-bg .compare-preview-content h3 { color: var(--white); }
+.compare-preview.new-bg .compare-preview-content p { color: rgba(255,255,255,0.85); }
+.compare-body { padding: 28px 32px; }
+.compare-body h4 { font-family: var(--serif); font-size: 24px; font-weight: 700; margin-bottom: 8px; color: var(--barn); }
+.compare-body p { color: var(--ink-soft); font-size: 14px; margin-bottom: 20px; }
+.compare-body ul { list-style: none; margin-bottom: 24px; }
+.compare-body li { padding: 6px 0; font-size: 14px; color: var(--ink-soft); display: flex; align-items: flex-start; gap: 10px; }
+.compare-body li::before { font-size: 12px; margin-top: 2px; flex-shrink: 0; font-weight: 700; }
+.current li::before { content: '\2717'; color: var(--red); }
+.new li::before { content: '\2713'; color: var(--green); }
+.compare-cta { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; transition: all 0.25s; }
+.cta-current { border: 2px solid var(--red); color: var(--red); }
+.cta-current:hover { background: var(--red); color: var(--white); }
+.cta-new { background: var(--barn); color: var(--white); }
+.cta-new:hover { background: var(--barn-deep); }
+
+.bombshell-section { background: var(--barn); color: var(--cream); }
+.bombshell-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; align-items: center; }
+.bombshell-stat { font-family: var(--serif); font-size: clamp(96px, 12vw, 180px); font-weight: 700; line-height: 1; color: var(--butter); letter-spacing: -0.02em; }
+.bombshell-stat-label { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(250,246,236,0.55); margin-top: 18px; }
+.bombshell-content h2 { font-family: var(--serif); font-size: clamp(32px, 4vw, 56px); font-weight: 700; line-height: 1.05; margin-bottom: 24px; color: var(--white); }
+.bombshell-content h2 em { font-style: italic; color: var(--butter); }
+.bombshell-content p { color: rgba(250,246,236,0.85); font-size: 17px; line-height: 1.7; margin-bottom: 16px; }
+.bombshell-content p strong { color: var(--white); font-weight: 700; }
+.competitor-list { margin-top: 24px; padding: 20px 24px; background: rgba(242, 201, 76, 0.08); border-left: 3px solid var(--butter); border-radius: 4px; }
+.competitor-list-title { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--butter); font-weight: 700; margin-bottom: 12px; }
+.competitor-row { display: flex; justify-content: space-between; padding: 6px 0; font-size: 14px; color: rgba(250,246,236,0.78); border-bottom: 1px solid rgba(242, 201, 76, 0.1); }
+.competitor-row:last-child { border-bottom: none; }
+.competitor-row .rank { color: var(--butter); font-weight: 700; }
+
+.plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.plan-card { padding: 32px; background: var(--white); border: 2px solid var(--line); border-radius: 6px; transition: all 0.3s; position: relative; }
+.plan-card:hover { border-color: var(--red); transform: translateY(-4px); box-shadow: 0 12px 32px rgba(166, 38, 28, 0.08); }
+.plan-num { font-family: var(--serif); font-size: 13px; color: var(--red); font-weight: 700; margin-bottom: 16px; display: block; letter-spacing: 0.05em; }
+.plan-card h4 { font-family: var(--serif); font-size: 24px; font-weight: 700; line-height: 1.15; margin-bottom: 12px; color: var(--barn); }
+.plan-card p { color: var(--ink-soft); font-size: 14px; line-height: 1.6; }
+.plan-week { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--butter-deep); font-weight: 700; margin-top: 16px; display: inline-block; }
+
+.scorecard { border: 2px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--white); }
+.scorecard-header { display: grid; grid-template-columns: 2fr 1fr 1fr; padding: 24px 32px; background: var(--bone); border-bottom: 2px solid var(--line); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; color: var(--barn); }
+.scorecard-row { display: grid; grid-template-columns: 2fr 1fr 1fr; padding: 18px 32px; border-bottom: 1px solid var(--line); align-items: center; }
+.scorecard-row:last-child { border-bottom: none; }
+.scorecard-row:hover { background: var(--cream); }
+.scorecard-label { font-size: 15px; color: var(--barn); }
+.scorecard-cell { font-size: 14px; }
+.scorecard-cell.current { color: var(--red); }
+.scorecard-cell.new { color: var(--green); font-weight: 700; }
+
+.cta-section { padding: 120px 0; text-align: center; background: var(--cream); }
+.cta-section h2 { font-family: var(--serif); font-size: clamp(36px, 5vw, 64px); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 24px; line-height: 1.05; color: var(--barn); }
+.cta-section h2 em { font-style: italic; color: var(--red); }
+.cta-section p { color: var(--ink-soft); font-size: 17px; margin-bottom: 40px; max-width: 580px; margin-left: auto; margin-right: auto; }
+.cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.cta-button { display: inline-flex; align-items: center; gap: 8px; padding: 18px 36px; border-radius: 4px; font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; transition: all 0.25s; }
+.cta-button.primary { background: var(--red); color: var(--white); }
+.cta-button.primary:hover { background: var(--red-deep); transform: translateY(-2px); }
+.cta-button.ghost { border: 2px solid var(--line); color: var(--barn); background: var(--white); }
+.cta-button.ghost:hover { border-color: var(--red); color: var(--red); }
+
+footer { padding: 32px 0; border-top: 2px solid var(--line); text-align: center; font-size: 12px; color: var(--ink-soft); background: var(--bone); }
+footer a { color: var(--red); }
+
+@media (max-width: 1024px) {
+  .compare-grid { grid-template-columns: 1fr; }
+  .bombshell-grid { grid-template-columns: 1fr; gap: 32px; }
+  .plan-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .plan-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="topbar-tag">Search Audit Report &middot; Prepared by AG1 Consulting</span>
+    <span>For Jim &amp; Kayla Scray &middot; Scray Cheese Factory &amp; Shoppe</span>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <span class="eyebrow">Prepared for Jim &amp; Kayla Scray &middot; AG1 Consulting</span>
+      <h1>102 years.<br>Four generations.<br>None of it <em>readable</em> to AI search.</h1>
+      <p>What scraycheese.com and the Scray Cheese knowledge graph look like to Google AI search and the cheese-curious buyer today, versus what 90 days of AEO, schema, and Belgian-heritage content could deliver. The 1924 origin, Edgar's Wisconsin cheese awards, the 2024 centennial, and Kayla's fourth-generation continuity are real. AI search just doesn't see them.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Scray Cheese: <em>before vs after</em></h2>
+    <p class="section-sub">Same De Pere factory. Same 102-year-old Belgian-Wisconsin family. Same Gouda recipe Edward Scray pressed by hand in 1924. Two very different chances of getting cited when an AI engine answers "best Wisconsin cheese factory," "De Pere cheese," or "heritage Wisconsin cheesemaker."</p>
+
+    <div class="compare-grid">
+      <div class="compare-card">
+        <div class="compare-label current">Today &middot; Live Site</div>
+        <div class="compare-preview current-bg">
+          <div class="compare-preview-content">
+            <h3>scraycheese.com</h3>
+            <p>Currently live &middot; Click to view</p>
+          </div>
+        </div>
+        <div class="compare-body current">
+          <h4>What's there now</h4>
+          <p>A century of heritage exists. The schema, the Person markup, and the citable content do not. AI engines deciding who to surface for "Wisconsin cheese factory" do not know Scray exists at the level the family has actually earned.</p>
+          <ul>
+            <li>No Person schema for Edward, Edgar, Jim, or Kayla Scray</li>
+            <li>Belgian-immigrant 1849 heritage not in any structured content</li>
+            <li>Edgar Scray's Wisconsin cheese awards (Gouda, Cheddar, Colby, Butter) absent from Award schema</li>
+            <li>Centennial 2024 (covered by The Business News of Northeast Wisconsin) not in NewsArticle schema</li>
+            <li>No dedicated /cheese-curds-de-pere page (highest-volume regional query, no landing page)</li>
+            <li>No /gouda-wisconsin page despite Gouda being the original 1924 specialty</li>
+            <li>No /artisan-cheese-factory-tour or visit content optimized for tourism intent</li>
+            <li>Wholesale and restaurant-account page absent of structured Offer schema</li>
+          </ul>
+          <a href="https://scraycheese.com/" target="_blank" rel="noopener" class="compare-cta cta-current">View Live Site &rarr;</a>
+        </div>
+      </div>
+
+      <div class="compare-card">
+        <div class="compare-label new">Proposed &middot; Heritage + AEO Build</div>
+        <div class="compare-preview new-bg">
+          <div class="compare-preview-content">
+            <h3>The four-generation engine</h3>
+            <p>Click to explore the live demo &rarr;</p>
+          </div>
+        </div>
+        <div class="compare-body new">
+          <h4>What we'd ship</h4>
+          <p>An AEO-targeted Scray Cheese site that turns 102 years of Belgian-Wisconsin heritage into citable structured data. No platform migration. Foundation tier deploys in less than 7 days.</p>
+          <ul>
+            <li>Full Person schema for all four generations of Scray cheesemakers</li>
+            <li>Belgian-immigrant 1849-to-1924 heritage page with HistoricalEvent + Place schema</li>
+            <li>Edgar Scray Wisconsin cheese awards captured in Award schema</li>
+            <li>Centennial 2024 NewsArticle schema, linked to original Business News coverage</li>
+            <li>Dedicated /cheese-curds-de-pere landing page with FAQPage + Product schema</li>
+            <li>Dedicated /gouda-wisconsin page anchoring the 1924 original specialty</li>
+            <li>/artisan-cheese-factory-tour content tied to Northeast WI tourism funnel</li>
+            <li>Wholesale + restaurant-account page with Offer + ServiceArea schema</li>
+            <li>Performance gate: cited in AI Overview / ChatGPT / Perplexity for at least three target queries by day 90, or work continues at no additional cost</li>
+          </ul>
+          <a href="../" class="compare-cta cta-new">Open the Demo &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bombshell-section">
+  <div class="container">
+    <div class="bombshell-grid">
+      <div>
+        <div class="bombshell-stat">102</div>
+        <div class="bombshell-stat-label">Years of Belgian-Wisconsin Scray cheesemaking invisible to AI search</div>
+      </div>
+      <div class="bombshell-content">
+        <h2>The cheese is real.<br>The schema doesn't <em>say so.</em></h2>
+        <p>Scray Cheese Factory opened in De Pere in 1924. Four generations of the same Belgian-American family have run it without a single sale. Edgar Scray won multiple Wisconsin cheese awards. The centennial was celebrated in 2024 with regional press coverage. None of that is in the structured data that decides who an AI engine cites.</p>
+        <p>When a buyer in Chicago, a chef in Milwaukee, or a tourist in Door County asks ChatGPT for "the oldest family-owned cheese factory in Wisconsin," <strong>BelGioioso, Sartori, Carr Valley, and Henning's get cited.</strong> They are excellent cheese makers. None of them is 102 years old, four generations in, and still owned by the founding family at the founding address. Scray is. The schema does not say so.</p>
+        <div class="competitor-list">
+          <div class="competitor-list-title">Who currently owns "Wisconsin cheese factory" AI citations</div>
+          <div class="competitor-row"><span>BelGioioso (Green Bay)</span><span class="rank">Cited</span></div>
+          <div class="competitor-row"><span>Sartori Cheese (Plymouth)</span><span class="rank">Cited</span></div>
+          <div class="competitor-row"><span>Carr Valley Cheese (La Valle)</span><span class="rank">Cited</span></div>
+          <div class="competitor-row"><span>Henning's Cheese (Kiel)</span><span class="rank">Cited</span></div>
+          <div class="competitor-row"><span>Widmer's Cheese Cellars (Theresa)</span><span class="rank">Cited</span></div>
+          <div class="competitor-row"><span>Scray Cheese (De Pere)</span><span class="rank">Not cited</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2 class="section-title">The <em>90-day</em> plan.</h2>
+    <p class="section-sub">Four phases. Foundation deploys in less than 7 days. Schema and Person markup ship in week two. Heritage content, centennial coverage, and the cheese-curds funnel follow. By day 90, Scray is appearing in AI Overview answers for the queries that matter.</p>
+
+    <div class="plan-grid">
+      <div class="plan-card">
+        <span class="plan-num">Phase 01</span>
+        <h4>Foundation Build</h4>
+        <p>New homepage and core pages with full FAQPage, FoodEstablishment, and Organization schema. The 102-year, four-generation, Belgian-Wisconsin story finally in structured data.</p>
+        <span class="plan-week">Week 1</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-num">Phase 02</span>
+        <h4>Person + Award + Centennial Schema</h4>
+        <p>Person schema for Edward, Edgar, Jim, and Kayla Scray. Award schema for Edgar's Wisconsin cheese wins. NewsArticle schema for the 2024 centennial coverage.</p>
+        <span class="plan-week">Week 2 to 3</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-num">Phase 03</span>
+        <h4>Cheese Curds + Gouda Funnels</h4>
+        <p>/cheese-curds-de-pere and /gouda-wisconsin landing pages with Product + FAQPage schema. /artisan-cheese-factory-tour content tied to Door County and Green Bay tourism intent.</p>
+        <span class="plan-week">Weeks 3 to 6</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-num">Phase 04</span>
+        <h4>Wholesale + Citation Campaign</h4>
+        <p>Wholesale page with Offer + ServiceArea schema for restaurant accounts. Press citations: Wisconsin Cheese Industry News, Travel Wisconsin, Edible Door, Wisconsin Public Radio food coverage.</p>
+        <span class="plan-week">Weeks 4 to 12</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">The <em>scorecard.</em></h2>
+    <p class="section-sub">Every signal Google AI search and the cheese-curious buyer evaluate, the current scraycheese.com graded against the 90-day rebuild.</p>
+
+    <div class="scorecard">
+      <div class="scorecard-header">
+        <div>Signal</div>
+        <div>Today</div>
+        <div>After plan</div>
+      </div>
+      <div class="scorecard-row"><div class="scorecard-label">Person schema (Edward / Edgar / Jim / Kayla)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; All four</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Belgian-immigrant 1849 heritage page</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Edgar's Wisconsin cheese Award schema</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Centennial 2024 NewsArticle schema</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; Linked</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">/cheese-curds-de-pere landing page</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">/gouda-wisconsin landing page</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">/artisan-cheese-factory-tour content</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Wholesale + restaurant-account Offer schema</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">FAQPage + Product structured data</div><div class="scorecard-cell current">&times; Light</div><div class="scorecard-cell new">&check; Full</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">AI Overview / ChatGPT / Perplexity citation</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; 3+ queries</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Performance gate (page-1 Wisconsin curd queries)</div><div class="scorecard-cell current">Below page 3</div><div class="scorecard-cell new">Page 1 target</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Design tier</div><div class="scorecard-cell current">B</div><div class="scorecard-cell new">A+</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <h2>The cheese is 102 years old.<br>The <em>schema</em> is zero.</h2>
+    <p>BelGioioso isn't winning on cheese. They're winning on structured data. Let's fix that for Scray.</p>
+    <div class="cta-buttons">
+      <a href="mailto:info@andreicopy.net" class="cta-button primary">Book the Strategy Call &rarr;</a>
+      <a href="../" class="cta-button ghost">Open the Demo &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>AG1 Consulting &middot; Andrei Givero &middot; info@andreicopy.net &middot; <a href="https://andrei170.github.io/ag1/">andrei170.github.io/ag1</a></span>
+</footer>
+
+</body>
+</html>
